@@ -6,7 +6,7 @@ L'obiettivo è capire quanta parte dei consumi dell'isola potrà coprire il nuov
 
 ## L'impianto
 
-Potenza (1.277,9 kWp), numero di moduli (1.966) e capacità delle batterie (circa 1.989 kWh) vengono dal post dell'installatore a fine lavori. Il progetto pubblicato da SEA, la società elettrica dell'isola, riporta una taglia minore: 993,7 kW e 1.352 moduli. La base è il dato del post, perché nelle foto aeree si contano circa 110 inseguitori da 18 moduli, quasi 2.000 moduli. Manca però una conferma ufficiale, e nella pagina si può scegliere anche la potenza del progetto.
+Potenza (1.277,9 kWp), numero di moduli (1.966) e capacità delle batterie (circa 1.989 kWh) vengono dal post dell'installatore a fine lavori. Il progetto pubblicato da SEA, la società elettrica dell'isola, riporta una taglia minore: 993,7 kWp e 1.352 moduli. La base è il dato del post, perché nelle foto aeree si contano circa 110 inseguitori da 18 moduli, quasi 2.000 moduli. Manca però una conferma ufficiale, e nella pagina si può scegliere anche la potenza del progetto.
 
 ## La posizione
 

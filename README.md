@@ -6,7 +6,7 @@ L'obiettivo è capire quanta parte dei consumi dell'isola potrà coprire il nuov
 
 ## L'impianto
 
-Potenza (1.277,9 kWp), numero di moduli (1.966) e capacità delle batterie (circa 1.989 kWh) vengono dal post dell'installatore a fine lavori. Il progetto pubblicato da SEA, la società elettrica dell'isola, riporta una taglia minore, 993,7 kW: è stato usato il dato più recente.
+Potenza (1.277,9 kWp), numero di moduli (1.966) e capacità delle batterie (circa 1.989 kWh) vengono dal post dell'installatore a fine lavori. Il progetto pubblicato da SEA, la società elettrica dell'isola, riporta una taglia minore: 993,7 kW e 1.352 moduli. La base è il dato del post, perché nelle foto aeree si contano circa 110 inseguitori da 18 moduli, quasi 2.000 moduli. Manca però una conferma ufficiale, e nella pagina si può scegliere anche la potenza del progetto.
 
 ## La posizione
 
@@ -26,10 +26,14 @@ Non si sa ancora come verranno usate. L'ipotesi è che ci passi metà del sole, 
 
 ## Il risultato
 
-A regime il sole potrebbe coprire circa il 18% dei consumi annui: dall'11% di dicembre al 29% di aprile. Ad agosto si fermerebbe al 13%, perché i consumi più che triplicano rispetto all'inverno. Il resto continuerebbe a venire quasi tutto dalla centrale a gasolio.
+A regime il sole potrebbe coprire tra il 14 e il 20% dei consumi annui, a seconda delle ipotesi. Nello scenario base è circa il 18%: dall'11% di dicembre al 29% di aprile. Ad agosto si fermerebbe al 13%, perché i consumi più che triplicano rispetto all'inverno. Il resto continuerebbe a venire quasi tutto dalla centrale a gasolio.
 
-Le batterie piene potrebbero reggere l'isola per circa due ore a dicembre e meno di 40 minuti ad agosto: spostano energia dal giorno alla sera, non dall'estate all'inverno.
+Le batterie piene potrebbero reggere l'isola per meno di due ore a dicembre e poco più di mezz'ora ad agosto: spostano energia dal giorno alla sera, non dall'estate all'inverno.
 
 ## I limiti
 
-Consumi, resa e uso delle batterie sono ipotesi, modificabili nella pagina. Con il consumo più alto la copertura annua scende a circa il 14%; con la resa dichiarata da SEA sale a circa il 20%. I consumi si basano su dati di qualche anno fa. Solo i dati di produzione, quando l'impianto sarà in funzione da almeno un anno, potranno confermare questi numeri.
+Potenza, consumi, resa e uso delle batterie sono ipotesi, modificabili nella pagina. Con il consumo più alto la copertura annua scende a circa il 14%; con la resa dichiarata da SEA sale a circa il 20%. Con la potenza del progetto iniziale e i consumi più alti si scende all'11%.
+
+Il modello usa tutto il sole prodotto. Una simulazione oraria indica che con le batterie se ne perderebbe al massimo il 3%, anche tenendo i diesel accesi ad almeno 500 kW; senza batterie si arriverebbe al 12%.
+
+I consumi si basano su dati di qualche anno fa. Solo i dati di produzione, quando l'impianto sarà in funzione da almeno un anno, potranno confermare questi numeri.

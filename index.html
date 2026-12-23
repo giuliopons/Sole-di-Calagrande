@@ -20,6 +20,9 @@ section{padding-block:clamp(32px,5vw,60px)}small,.note{font-size:14px;color:var(
 <style>
 .hero{background:var(--sea);color:var(--seaT);padding-top:clamp(24px,4vw,44px)}
 .hero p{margin:12px 0 0;opacity:.95}
+.hero .w{position:relative}
+#ib{position:relative;width:28px;height:28px;padding:0;border:2px solid currentColor;border-radius:50%;background:none;color:inherit;font:italic 700 17px/1 Georgia,serif;vertical-align:.2em;cursor:pointer}#ib::after{content:"";position:absolute;inset:-10px}#ib[aria-expanded=true]{background:var(--sun);border-color:var(--sun);color:#1c1600}
+#it{position:absolute;z-index:9;left:max(16px,3vw);right:max(16px,3vw);max-width:460px;margin-top:10px;padding:16px 18px;border-radius:10px;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.45;box-shadow:0 10px 34px #0007}#it p{margin:8px 0 0;opacity:1}#it ul{margin:8px 0 0;padding-left:1.2em}#it li{padding:2px 0}
 .map{position:relative;margin-top:14px}.map svg{display:block;width:100%;height:auto;overflow:visible}
 .map circle{transition:r .45s}
 .tag{position:absolute;line-height:1.2;font-size:14px}.tag b{display:block;font-size:clamp(20px,3.4vw,34px);font-weight:750;font-stretch:88%}
@@ -38,8 +41,12 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 </style>
 <main>
 <header class="hero"><div class="w">
-<h1>Il sole di Calagrande può coprire tra il 14 e il 20% dell'elettricità di Favignana</h1>
-<p>Stima a impianto in funzione, con uno scenario base del 18%: i lavori sono appena finiti e non ci sono ancora dati di esercizio. Scegli il mese: i cerchi sono l'energia prodotta in un giorno medio.</p>
+<h1>Il sole di Calagrande può coprire tra il 14 e il 20% dell'elettricità di <span style="white-space:nowrap">Favignana <button id="ib" type="button" aria-label="Perché tra il 14 e il 20%?" aria-expanded="false" aria-controls="it">i</button></span></h1>
+<div id="it" role="note" hidden><b>Perché tra il 14 e il 20%?</b>
+<p>Il risultato dipende da due cose che non si conoscono con certezza:</p>
+<ul><li><b>quanto consuma l'isola:</b> con i consumi del decreto del 2017, più alti, il sole copre il 14%;</li><li><b>quanto rende l'impianto:</b> con la resa dichiarata da SEA, il sole copre il 20%.</li></ul>
+<p>Lo scenario base, con i consumi dello studio più recente e una resa più prudente, dà il 18%. Il 20% è ottimistico, perché suppone che nessuna parte del sole vada persa.</p></div>
+<p>È una stima: i lavori sono appena finiti e non ci sono ancora dati reali. Scegli il mese: i cerchi sono l'energia prodotta in un giorno medio.</p>
 <div class="map"><svg id="map" viewBox="0 -75 1000 725" role="img" aria-label="Mappa di Favignana con l'impianto di Calagrande a ovest e la centrale diesel a est del paese"></svg>
 <div class="tag" style="left:0;top:0">Campo di Calagrande<b class="num" id="mpv"></b></div>
 <div class="tag" style="left:60%;top:0">Centrale a gasolio<b class="num" id="mdi"></b></div>
@@ -161,5 +168,6 @@ $('play').onclick=()=>{if(tm)return stop();$('pi').setAttribute('d','M3 2h4v14H3
 $('mese').oninput=e=>{stop();S.m=+e.target.value;draw()};$('bs').oninput=e=>{S.b=+e.target.value;draw()};
 $('ch').onclick=e=>{const b=e.target.closest('button');if(!b)return;stop();S.m=+b.dataset.i;draw();$('ch').children[S.m].focus({preventScroll:true})};
 for(const k of[0,1]){$('p'+k).onchange=e=>{S.p=+e.target.value;draw()};$('d'+k).onchange=e=>{S.d=+e.target.value;draw()};$('y'+k).onchange=e=>{S.y=+e.target.value;draw()}}
+const tip=o=>{$('it').hidden=!o;$('ib').setAttribute('aria-expanded',o)};$('ib').onclick=e=>{e.stopPropagation();tip($('it').hidden)};document.addEventListener('click',e=>{if(!e.target.closest('#it'))tip(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')tip(false)});
 const h=window.claude?.hot;h?.snapshot?.(()=>S);const go=d=>{if(d&&d.y)S={...S,...d};draw()};h?.ready?h.ready(go):go(h?.data);
 }</script></body></html>
